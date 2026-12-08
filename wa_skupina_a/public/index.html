@@ -1,0 +1,111 @@
+<!doctype html>
+<html lang="cs">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Energy Radar – správa cen a slev</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="page">
+    <header class="topbar">
+      <div>
+        <h1>Energy Radar</h1>
+        <p class="subtitle">Nahlásit cenu a spravovat aktivní nabídky</p>
+      </div>
+      <div class="topbar-actions">
+        <span id="subscribersInfo" class="status-pill online">
+          <span class="dot"></span>
+          <span class="status-text">Načítám…</span>
+        </span>
+      </div>
+    </header>
+
+    <form id="reportForm" class="card form-card">
+      <div class="form-head">
+        <h2 id="formTitle">Nové hlášení ceny</h2>
+        <button type="button" id="cancelEdit" class="btn-secondary btn-sm" hidden>Zrušit úpravu</button>
+      </div>
+
+      <div class="grid-4">
+        <label>Produkt
+          <select id="productPreset"></select>
+        </label>
+        <label>Adresa / obchod
+          <select id="shopPreset"></select>
+        </label>
+        <label>Cena (Kč)
+          <input id="price" type="number" step="0.1" min="0.1" required placeholder="29.9">
+        </label>
+        <label>Platí do
+          <input id="validUntil" type="date" required>
+        </label>
+      </div>
+
+      <div id="customProductBox" class="sub-box" hidden>
+        <div class="row">
+          <label>Značka
+            <input id="brand" placeholder="např. Monster">
+          </label>
+          <label>Příchuť / varianta
+            <input id="product" placeholder="např. Ultra White">
+          </label>
+        </div>
+      </div>
+
+      <div id="customShopBox" class="sub-box" hidden>
+        <div class="sub-box-head">
+          <span>Nová adresa obchodu (uloží se pro příště)</span>
+          <button type="button" id="locate" class="btn-secondary btn-sm">Použít moji polohu</button>
+        </div>
+        <div class="row">
+          <label>Název obchodu
+            <input id="shopName" placeholder="např. Tesco Anděl">
+          </label>
+          <label>Adresa / město
+            <input id="shopCity" placeholder="např. Plzeňská 8, Praha">
+          </label>
+        </div>
+        <div class="row">
+          <label>Zeměpisná šířka (lat)
+            <input id="lat" type="number" step="any" min="-90" max="90" placeholder="50.0715">
+          </label>
+          <label>Zeměpisná délka (lon)
+            <input id="lon" type="number" step="any" min="-180" max="180" placeholder="14.4012">
+          </label>
+        </div>
+      </div>
+
+      <details id="packDetails" class="pack-details">
+        <summary>Balení (výchozí: 1× 500 ml)</summary>
+        <div class="row pack-row">
+          <label>Počet plechovek
+            <input id="cans" type="number" min="1" step="1" value="1" required>
+          </label>
+          <label>Objem jedné (ml)
+            <input id="volumeMl" type="number" min="1" step="1" value="500" required>
+          </label>
+        </div>
+      </details>
+
+      <div class="form-footer">
+        <span class="hint">Stačí 4 údaje; nové adresy se ukládají do databáze.</span>
+        <button type="submit" id="submitBtn" class="btn-primary">Odeslat hlášení</button>
+      </div>
+    </form>
+
+    <div id="result" class="result" hidden></div>
+
+    <section class="deals-section">
+      <div class="section-head">
+        <h2>Aktivní nabídky a slevy</h2>
+        <span id="dealsCount" class="muted">0 nabídek</span>
+      </div>
+      <ul id="dealsList" class="deals"></ul>
+      <p id="dealsEmpty" class="card empty" hidden>Zatím nejsou uložené žádné nabídky.</p>
+    </section>
+  </div>
+
+  <script src="app.js"></script>
+</body>
+</html>

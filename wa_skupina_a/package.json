@@ -1,0 +1,15 @@
+{
+  "name": "energy-radar-a",
+  "version": "1.0.0",
+  "description": "Aplikace A – přijímá hlášení cen energy drinků, pozná slevu a rozesílá webhooky odběratelům",
+  "type": "module",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "engines": {
+    "node": ">=22"
+  },
+  "dependencies": {
+    "express": "^4.21.0"
+  }
+}

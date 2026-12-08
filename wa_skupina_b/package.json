@@ -1,0 +1,17 @@
+{
+  "name": "energy-radar-b",
+  "version": "1.0.0",
+  "description": "Aplikace B – slevy na energy drinky v okolí přes WebSocket, data z webhooků aplikace A",
+  "type": "module",
+  "scripts": {
+    "start": "node server.js",
+    "mock-a": "node mock-a.js"
+  },
+  "engines": {
+    "node": ">=22"
+  },
+  "dependencies": {
+    "express": "^4.21.0",
+    "ws": "^8.18.0"
+  }
+}

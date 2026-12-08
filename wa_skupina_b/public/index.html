@@ -1,0 +1,57 @@
+<!doctype html>
+<html lang="cs">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Slevy na energy drinky</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="page">
+    <header class="topbar">
+      <div>
+        <h1>Energy Radar</h1>
+        <p class="subtitle">Živé ceny a slevy na energy drinky v okolí</p>
+      </div>
+      <div class="topbar-actions">
+        <span id="statusPill" class="status-pill">
+          <span class="dot"></span>
+          <span class="status-text">Připojování…</span>
+        </span>
+      </div>
+    </header>
+
+    <form id="filter" class="card filter">
+      <label>Značka
+        <select id="brand">
+          <option value="">Všechny</option>
+          <option selected>Monster</option>
+          <option>Red Bull</option>
+          <option>Rockstar</option>
+          <option>Big Shock</option>
+        </select>
+      </label>
+      <label>Okruh (km)
+        <input id="radius" type="number" min="1" max="100" value="5">
+      </label>
+      <label class="toggle">
+        <input id="onlySale" type="checkbox" checked>
+        Jen ve slevě
+      </label>
+      <button type="button" id="locate" class="btn-secondary">Moje poloha</button>
+    </form>
+
+    <div class="meta-bar">
+      <span id="position" class="muted">Poloha: centrum Prahy</span>
+      <span id="count" class="muted"></span>
+    </div>
+
+    <p id="warning" class="warning" hidden></p>
+
+    <ul id="deals" class="deals"></ul>
+    <p id="empty" class="card empty" hidden>Žádné slevy v okolí.</p>
+  </div>
+
+  <script src="app.js"></script>
+</body>
+</html>

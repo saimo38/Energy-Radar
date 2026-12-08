@@ -1,0 +1,1479 @@
+{
+  "reports": [
+    {
+      "brand": "Monster",
+      "product": "Ultra White",
+      "shop": "Albert Národní",
+      "pricePerLiter": 74.1,
+      "reportedAt": 1794139200000
+    },
+    {
+      "brand": "Monster",
+      "product": "Mango Loco",
+      "shop": "Billa Vinohrady",
+      "pricePerLiter": 83.37,
+      "reportedAt": 1794139200000
+    },
+    {
+      "brand": "Monster",
+      "product": "Original",
+      "shop": "Lidl Florenc",
+      "pricePerLiter": 74.4,
+      "reportedAt": 1794139200000
+    },
+    {
+      "brand": "Red Bull",
+      "product": "Original",
+      "shop": "Kaufland Smíchov",
+      "pricePerLiter": 135.95,
+      "reportedAt": 1794139200000
+    },
+    {
+      "brand": "Rockstar",
+      "product": "Original",
+      "shop": "Tesco Karlín",
+      "pricePerLiter": 57.28,
+      "reportedAt": 1794139200000
+    },
+    {
+      "brand": "Big Shock",
+      "product": "Original",
+      "shop": "Globus Zličín",
+      "pricePerLiter": 50.16,
+      "reportedAt": 1794139200000
+    },
+    {
+      "brand": "Monster",
+      "product": "Ultra White",
+      "shop": "Billa Vinohrady",
+      "pricePerLiter": 76.67,
+      "reportedAt": 1794225600000
+    },
+    {
+      "brand": "Monster",
+      "product": "Mango Loco",
+      "shop": "Lidl Florenc",
+      "pricePerLiter": 82.02,
+      "reportedAt": 1794225600000
+    },
+    {
+      "brand": "Monster",
+      "product": "Original",
+      "shop": "Kaufland Smíchov",
+      "pricePerLiter": 77.94,
+      "reportedAt": 1794225600000
+    },
+    {
+      "brand": "Red Bull",
+      "product": "Original",
+      "shop": "Tesco Karlín",
+      "pricePerLiter": 140.6,
+      "reportedAt": 1794225600000
+    },
+    {
+      "brand": "Rockstar",
+      "product": "Original",
+      "shop": "Globus Zličín",
+      "pricePerLiter": 57.03,
+      "reportedAt": 1794225600000
+    },
+    {
+      "brand": "Big Shock",
+      "product": "Original",
+      "shop": "Albert Národní",
+      "pricePerLiter": 50.68,
+      "reportedAt": 1794225600000
+    },
+    {
+      "brand": "Monster",
+      "product": "Ultra White",
+      "shop": "Lidl Florenc",
+      "pricePerLiter": 80.47,
+      "reportedAt": 1794312000000
+    },
+    {
+      "brand": "Monster",
+      "product": "Mango Loco",
+      "shop": "Kaufland Smíchov",
+      "pricePerLiter": 77.94,
+      "reportedAt": 1794312000000
+    },
+    {
+      "brand": "Monster",
+      "product": "Original",
+      "shop": "Tesco Karlín",
+      "pricePerLiter": 75.04,
+      "reportedAt": 1794312000000
+    },
+    {
+      "brand": "Red Bull",
+      "product": "Original",
+      "shop": "Globus Zličín",
+      "pricePerLiter": 142.91,
+      "reportedAt": 1794312000000
+    },
+    {
+      "brand": "Rockstar",
+      "product": "Original",
+      "shop": "Albert Národní",
+      "pricePerLiter": 57.11,
+      "reportedAt": 1794312000000
+    },
+    {
+      "brand": "Big Shock",
+      "product": "Original",
+      "shop": "Billa Vinohrady",
+      "pricePerLiter": 47.77,
+      "reportedAt": 1794312000000
+    },
+    {
+      "brand": "Monster",
+      "product": "Ultra White",
+      "shop": "Kaufland Smíchov",
+      "pricePerLiter": 79.43,
+      "reportedAt": 1794398400000
+    },
+    {
+      "brand": "Monster",
+      "product": "Mango Loco",
+      "shop": "Tesco Karlín",
+      "pricePerLiter": 79.74,
+      "reportedAt": 1794398400000
+    },
+    {
+      "brand": "Monster",
+      "product": "Original",
+      "shop": "Globus Zličín",
+      "pricePerLiter": 79.21,
+      "reportedAt": 1794398400000
+    },
+    {
+      "brand": "Red Bull",
+      "product": "Original",
+      "shop": "Albert Národní",
+      "pricePerLiter": 144.3,
+      "reportedAt": 1794398400000
+    },
+    {
+      "brand": "Rockstar",
+      "product": "Original",
+      "shop": "Billa Vinohrady",
+      "pricePerLiter": 53.89,
+      "reportedAt": 1794398400000
+    },
+    {
+      "brand": "Big Shock",
+      "product": "Original",
+      "shop": "Lidl Florenc",
+      "pricePerLiter": 50.07,
+      "reportedAt": 1794398400000
+    },
+    {
+      "brand": "Monster",
+      "product": "Ultra White",
+      "shop": "Tesco Karlín",
+      "pricePerLiter": 81.3,
+      "reportedAt": 1794484800000
+    },
+    {
+      "brand": "Monster",
+      "product": "Mango Loco",
+      "shop": "Globus Zličín",
+      "pricePerLiter": 81.51,
+      "reportedAt": 1794484800000
+    },
+    {
+      "brand": "Monster",
+      "product": "Original",
+      "shop": "Albert Národní",
+      "pricePerLiter": 77.09,
+      "reportedAt": 1794484800000
+    },
+    {
+      "brand": "Red Bull",
+      "product": "Original",
+      "shop": "Billa Vinohrady",
+      "pricePerLiter": 141.08,
+      "reportedAt": 1794484800000
+    },
+    {
+      "brand": "Rockstar",
+      "product": "Original",
+      "shop": "Lidl Florenc",
+      "pricePerLiter": 58.31,
+      "reportedAt": 1794484800000
+    },
+    {
+      "brand": "Big Shock",
+      "product": "Original",
+      "shop": "Kaufland Smíchov",
+      "pricePerLiter": 52.04,
+      "reportedAt": 1794484800000
+    },
+    {
+      "brand": "Monster",
+      "product": "Ultra White",
+      "shop": "Globus Zličín",
+      "pricePerLiter": 77,
+      "reportedAt": 1794571200000
+    },
+    {
+      "brand": "Monster",
+      "product": "Mango Loco",
+      "shop": "Albert Národní",
+      "pricePerLiter": 78.68,
+      "reportedAt": 1794571200000
+    },
+    {
+      "brand": "Monster",
+      "product": "Original",
+      "shop": "Billa Vinohrady",
+      "pricePerLiter": 78.56,
+      "reportedAt": 1794571200000
+    },
+    {
+      "brand": "Red Bull",
+      "product": "Original",
+      "shop": "Lidl Florenc",
+      "pricePerLiter": 137.65,
+      "reportedAt": 1794571200000
+    },
+    {
+      "brand": "Rockstar",
+      "product": "Original",
+      "shop": "Kaufland Smíchov",
+      "pricePerLiter": 54.05,
+      "reportedAt": 1794571200000
+    },
+    {
+      "brand": "Big Shock",
+      "product": "Original",
+      "shop": "Tesco Karlín",
+      "pricePerLiter": 48.99,
+      "reportedAt": 1794571200000
+    },
+    {
+      "brand": "Monster",
+      "product": "Ultra White",
+      "shop": "Albert Národní",
+      "pricePerLiter": 77.44,
+      "reportedAt": 1794657600000
+    },
+    {
+      "brand": "Monster",
+      "product": "Mango Loco",
+      "shop": "Billa Vinohrady",
+      "pricePerLiter": 78.36,
+      "reportedAt": 1794657600000
+    },
+    {
+      "brand": "Monster",
+      "product": "Original",
+      "shop": "Lidl Florenc",
+      "pricePerLiter": 79.32,
+      "reportedAt": 1794657600000
+    },
+    {
+      "brand": "Red Bull",
+      "product": "Original",
+      "shop": "Kaufland Smíchov",
+      "pricePerLiter": 140.8,
+      "reportedAt": 1794657600000
+    },
+    {
+      "brand": "Rockstar",
+      "product": "Original",
+      "shop": "Tesco Karlín",
+      "pricePerLiter": 57.28,
+      "reportedAt": 1794657600000
+    },
+    {
+      "brand": "Big Shock",
+      "product": "Original",
+      "shop": "Globus Zličín",
+      "pricePerLiter": 51.89,
+      "reportedAt": 1794657600000
+    },
+    {
+      "brand": "Monster",
+      "product": "Ultra White",
+      "shop": "Billa Vinohrady",
+      "pricePerLiter": 74.56,
+      "reportedAt": 1794744000000
+    },
+    {
+      "brand": "Monster",
+      "product": "Mango Loco",
+      "shop": "Lidl Florenc",
+      "pricePerLiter": 78.19,
+      "reportedAt": 1794744000000
+    },
+    {
+      "brand": "Monster",
+      "product": "Original",
+      "shop": "Kaufland Smíchov",
+      "pricePerLiter": 76.46,
+      "reportedAt": 1794744000000
+    },
+    {
+      "brand": "Red Bull",
+      "product": "Original",
+      "shop": "Tesco Karlín",
+      "pricePerLiter": 140.12,
+      "reportedAt": 1794744000000
+    },
+    {
+      "brand": "Rockstar",
+      "product": "Original",
+      "shop": "Globus Zličín",
+      "pricePerLiter": 55.56,
+      "reportedAt": 1794744000000
+    },
+    {
+      "brand": "Big Shock",
+      "product": "Original",
+      "shop": "Albert Národní",
+      "pricePerLiter": 48.46,
+      "reportedAt": 1794744000000
+    },
+    {
+      "brand": "Monster",
+      "product": "Ultra White",
+      "shop": "Lidl Florenc",
+      "pricePerLiter": 81.19,
+      "reportedAt": 1794830400000
+    },
+    {
+      "brand": "Monster",
+      "product": "Mango Loco",
+      "shop": "Kaufland Smíchov",
+      "pricePerLiter": 76.44,
+      "reportedAt": 1794830400000
+    },
+    {
+      "brand": "Monster",
+      "product": "Original",
+      "shop": "Tesco Karlín",
+      "pricePerLiter": 74.98,
+      "reportedAt": 1794830400000
+    },
+    {
+      "brand": "Red Bull",
+      "product": "Original",
+      "shop": "Globus Zličín",
+      "pricePerLiter": 137.82,
+      "reportedAt": 1794830400000
+    },
+    {
+      "brand": "Rockstar",
+      "product": "Original",
+      "shop": "Albert Národní",
+      "pricePerLiter": 56.92,
+      "reportedAt": 1794830400000
+    },
+    {
+      "brand": "Big Shock",
+      "product": "Original",
+      "shop": "Billa Vinohrady",
+      "pricePerLiter": 52.12,
+      "reportedAt": 1794830400000
+    },
+    {
+      "brand": "Monster",
+      "product": "Ultra White",
+      "shop": "Kaufland Smíchov",
+      "pricePerLiter": 78.12,
+      "reportedAt": 1794916800000
+    },
+    {
+      "brand": "Monster",
+      "product": "Mango Loco",
+      "shop": "Tesco Karlín",
+      "pricePerLiter": 77.32,
+      "reportedAt": 1794916800000
+    },
+    {
+      "brand": "Monster",
+      "product": "Original",
+      "shop": "Globus Zličín",
+      "pricePerLiter": 75.28,
+      "reportedAt": 1794916800000
+    },
+    {
+      "brand": "Red Bull",
+      "product": "Original",
+      "shop": "Albert Národní",
+      "pricePerLiter": 136.97,
+      "reportedAt": 1794916800000
+    },
+    {
+      "brand": "Rockstar",
+      "product": "Original",
+      "shop": "Billa Vinohrady",
+      "pricePerLiter": 55.24,
+      "reportedAt": 1794916800000
+    },
+    {
+      "brand": "Big Shock",
+      "product": "Original",
+      "shop": "Lidl Florenc",
+      "pricePerLiter": 49.62,
+      "reportedAt": 1794916800000
+    },
+    {
+      "brand": "Monster",
+      "product": "Ultra White",
+      "shop": "Tesco Karlín",
+      "pricePerLiter": 76.69,
+      "reportedAt": 1795003200000
+    },
+    {
+      "brand": "Monster",
+      "product": "Mango Loco",
+      "shop": "Globus Zličín",
+      "pricePerLiter": 80.25,
+      "reportedAt": 1795003200000
+    },
+    {
+      "brand": "Monster",
+      "product": "Original",
+      "shop": "Albert Národní",
+      "pricePerLiter": 76.87,
+      "reportedAt": 1795003200000
+    },
+    {
+      "brand": "Red Bull",
+      "product": "Original",
+      "shop": "Billa Vinohrady",
+      "pricePerLiter": 136.27,
+      "reportedAt": 1795003200000
+    },
+    {
+      "brand": "Rockstar",
+      "product": "Original",
+      "shop": "Lidl Florenc",
+      "pricePerLiter": 58.28,
+      "reportedAt": 1795003200000
+    },
+    {
+      "brand": "Big Shock",
+      "product": "Original",
+      "shop": "Kaufland Smíchov",
+      "pricePerLiter": 49.79,
+      "reportedAt": 1795003200000
+    },
+    {
+      "brand": "Monster",
+      "product": "Ultra White",
+      "shop": "Globus Zličín",
+      "pricePerLiter": 80.83,
+      "reportedAt": 1795089600000
+    },
+    {
+      "brand": "Monster",
+      "product": "Mango Loco",
+      "shop": "Albert Národní",
+      "pricePerLiter": 81.08,
+      "reportedAt": 1795089600000
+    },
+    {
+      "brand": "Monster",
+      "product": "Original",
+      "shop": "Billa Vinohrady",
+      "pricePerLiter": 77.02,
+      "reportedAt": 1795089600000
+    },
+    {
+      "brand": "Red Bull",
+      "product": "Original",
+      "shop": "Lidl Florenc",
+      "pricePerLiter": 140.23,
+      "reportedAt": 1795089600000
+    },
+    {
+      "brand": "Rockstar",
+      "product": "Original",
+      "shop": "Kaufland Smíchov",
+      "pricePerLiter": 56.03,
+      "reportedAt": 1795089600000
+    },
+    {
+      "brand": "Big Shock",
+      "product": "Original",
+      "shop": "Tesco Karlín",
+      "pricePerLiter": 50.94,
+      "reportedAt": 1795089600000
+    },
+    {
+      "brand": "Monster",
+      "product": "Ultra White",
+      "shop": "Albert Národní",
+      "pricePerLiter": 81.43,
+      "reportedAt": 1795176000000
+    },
+    {
+      "brand": "Monster",
+      "product": "Mango Loco",
+      "shop": "Billa Vinohrady",
+      "pricePerLiter": 79.17,
+      "reportedAt": 1795176000000
+    },
+    {
+      "brand": "Monster",
+      "product": "Original",
+      "shop": "Lidl Florenc",
+      "pricePerLiter": 77.58,
+      "reportedAt": 1795176000000
+    },
+    {
+      "brand": "Red Bull",
+      "product": "Original",
+      "shop": "Kaufland Smíchov",
+      "pricePerLiter": 136.52,
+      "reportedAt": 1795176000000
+    },
+    {
+      "brand": "Rockstar",
+      "product": "Original",
+      "shop": "Tesco Karlín",
+      "pricePerLiter": 56.49,
+      "reportedAt": 1795176000000
+    },
+    {
+      "brand": "Big Shock",
+      "product": "Original",
+      "shop": "Globus Zličín",
+      "pricePerLiter": 49.25,
+      "reportedAt": 1795176000000
+    },
+    {
+      "brand": "Monster",
+      "product": "Ultra White",
+      "shop": "Billa Vinohrady",
+      "pricePerLiter": 76.68,
+      "reportedAt": 1795262400000
+    },
+    {
+      "brand": "Monster",
+      "product": "Mango Loco",
+      "shop": "Lidl Florenc",
+      "pricePerLiter": 79.13,
+      "reportedAt": 1795262400000
+    },
+    {
+      "brand": "Monster",
+      "product": "Original",
+      "shop": "Kaufland Smíchov",
+      "pricePerLiter": 78.24,
+      "reportedAt": 1795262400000
+    },
+    {
+      "brand": "Red Bull",
+      "product": "Original",
+      "shop": "Tesco Karlín",
+      "pricePerLiter": 145.29,
+      "reportedAt": 1795262400000
+    },
+    {
+      "brand": "Rockstar",
+      "product": "Original",
+      "shop": "Globus Zličín",
+      "pricePerLiter": 53.82,
+      "reportedAt": 1795262400000
+    },
+    {
+      "brand": "Big Shock",
+      "product": "Original",
+      "shop": "Albert Národní",
+      "pricePerLiter": 51.6,
+      "reportedAt": 1795262400000
+    },
+    {
+      "brand": "Monster",
+      "product": "Ultra White",
+      "shop": "Lidl Florenc",
+      "pricePerLiter": 74.71,
+      "reportedAt": 1795348800000
+    },
+    {
+      "brand": "Monster",
+      "product": "Mango Loco",
+      "shop": "Kaufland Smíchov",
+      "pricePerLiter": 79.25,
+      "reportedAt": 1795348800000
+    },
+    {
+      "brand": "Monster",
+      "product": "Original",
+      "shop": "Tesco Karlín",
+      "pricePerLiter": 73.37,
+      "reportedAt": 1795348800000
+    },
+    {
+      "brand": "Red Bull",
+      "product": "Original",
+      "shop": "Globus Zličín",
+      "pricePerLiter": 134.09,
+      "reportedAt": 1795348800000
+    },
+    {
+      "brand": "Rockstar",
+      "product": "Original",
+      "shop": "Albert Národní",
+      "pricePerLiter": 58.78,
+      "reportedAt": 1795348800000
+    },
+    {
+      "brand": "Big Shock",
+      "product": "Original",
+      "shop": "Billa Vinohrady",
+      "pricePerLiter": 48.6,
+      "reportedAt": 1795348800000
+    },
+    {
+      "brand": "Monster",
+      "product": "Ultra White",
+      "shop": "Kaufland Smíchov",
+      "pricePerLiter": 79.03,
+      "reportedAt": 1795435200000
+    },
+    {
+      "brand": "Monster",
+      "product": "Mango Loco",
+      "shop": "Tesco Karlín",
+      "pricePerLiter": 77.15,
+      "reportedAt": 1795435200000
+    },
+    {
+      "brand": "Monster",
+      "product": "Original",
+      "shop": "Globus Zličín",
+      "pricePerLiter": 75.67,
+      "reportedAt": 1795435200000
+    },
+    {
+      "brand": "Red Bull",
+      "product": "Original",
+      "shop": "Albert Národní",
+      "pricePerLiter": 141.3,
+      "reportedAt": 1795435200000
+    },
+    {
+      "brand": "Rockstar",
+      "product": "Original",
+      "shop": "Billa Vinohrady",
+      "pricePerLiter": 53.97,
+      "reportedAt": 1795435200000
+    },
+    {
+      "brand": "Big Shock",
+      "product": "Original",
+      "shop": "Lidl Florenc",
+      "pricePerLiter": 52.11,
+      "reportedAt": 1795435200000
+    },
+    {
+      "brand": "Monster",
+      "product": "Ultra White",
+      "shop": "Tesco Karlín",
+      "pricePerLiter": 81,
+      "reportedAt": 1795521600000
+    },
+    {
+      "brand": "Monster",
+      "product": "Mango Loco",
+      "shop": "Globus Zličín",
+      "pricePerLiter": 83.12,
+      "reportedAt": 1795521600000
+    },
+    {
+      "brand": "Monster",
+      "product": "Original",
+      "shop": "Albert Národní",
+      "pricePerLiter": 78.93,
+      "reportedAt": 1795521600000
+    },
+    {
+      "brand": "Red Bull",
+      "product": "Original",
+      "shop": "Billa Vinohrady",
+      "pricePerLiter": 145.71,
+      "reportedAt": 1795521600000
+    },
+    {
+      "brand": "Rockstar",
+      "product": "Original",
+      "shop": "Lidl Florenc",
+      "pricePerLiter": 57.46,
+      "reportedAt": 1795521600000
+    },
+    {
+      "brand": "Big Shock",
+      "product": "Original",
+      "shop": "Kaufland Smíchov",
+      "pricePerLiter": 48.88,
+      "reportedAt": 1795521600000
+    },
+    {
+      "brand": "Monster",
+      "product": "Ultra White",
+      "shop": "Globus Zličín",
+      "pricePerLiter": 74.18,
+      "reportedAt": 1795608000000
+    },
+    {
+      "brand": "Monster",
+      "product": "Mango Loco",
+      "shop": "Albert Národní",
+      "pricePerLiter": 77.99,
+      "reportedAt": 1795608000000
+    },
+    {
+      "brand": "Monster",
+      "product": "Original",
+      "shop": "Billa Vinohrady",
+      "pricePerLiter": 72.78,
+      "reportedAt": 1795608000000
+    },
+    {
+      "brand": "Red Bull",
+      "product": "Original",
+      "shop": "Lidl Florenc",
+      "pricePerLiter": 133.02,
+      "reportedAt": 1795608000000
+    },
+    {
+      "brand": "Rockstar",
+      "product": "Original",
+      "shop": "Kaufland Smíchov",
+      "pricePerLiter": 56.65,
+      "reportedAt": 1795608000000
+    },
+    {
+      "brand": "Big Shock",
+      "product": "Original",
+      "shop": "Tesco Karlín",
+      "pricePerLiter": 48.66,
+      "reportedAt": 1795608000000
+    },
+    {
+      "brand": "Monster",
+      "product": "Ultra White",
+      "shop": "Albert Národní",
+      "pricePerLiter": 79.88,
+      "reportedAt": 1795694400000
+    },
+    {
+      "brand": "Monster",
+      "product": "Mango Loco",
+      "shop": "Billa Vinohrady",
+      "pricePerLiter": 79.91,
+      "reportedAt": 1795694400000
+    },
+    {
+      "brand": "Monster",
+      "product": "Original",
+      "shop": "Lidl Florenc",
+      "pricePerLiter": 77.43,
+      "reportedAt": 1795694400000
+    },
+    {
+      "brand": "Red Bull",
+      "product": "Original",
+      "shop": "Kaufland Smíchov",
+      "pricePerLiter": 136.33,
+      "reportedAt": 1795694400000
+    },
+    {
+      "brand": "Rockstar",
+      "product": "Original",
+      "shop": "Tesco Karlín",
+      "pricePerLiter": 58.14,
+      "reportedAt": 1795694400000
+    },
+    {
+      "brand": "Big Shock",
+      "product": "Original",
+      "shop": "Globus Zličín",
+      "pricePerLiter": 48.68,
+      "reportedAt": 1795694400000
+    },
+    {
+      "brand": "Monster",
+      "product": "Ultra White",
+      "shop": "Billa Vinohrady",
+      "pricePerLiter": 77.02,
+      "reportedAt": 1795780800000
+    },
+    {
+      "brand": "Monster",
+      "product": "Mango Loco",
+      "shop": "Lidl Florenc",
+      "pricePerLiter": 83.15,
+      "reportedAt": 1795780800000
+    },
+    {
+      "brand": "Monster",
+      "product": "Original",
+      "shop": "Kaufland Smíchov",
+      "pricePerLiter": 73.1,
+      "reportedAt": 1795780800000
+    },
+    {
+      "brand": "Red Bull",
+      "product": "Original",
+      "shop": "Tesco Karlín",
+      "pricePerLiter": 139.85,
+      "reportedAt": 1795780800000
+    },
+    {
+      "brand": "Rockstar",
+      "product": "Original",
+      "shop": "Globus Zličín",
+      "pricePerLiter": 53.22,
+      "reportedAt": 1795780800000
+    },
+    {
+      "brand": "Big Shock",
+      "product": "Original",
+      "shop": "Albert Národní",
+      "pricePerLiter": 52.06,
+      "reportedAt": 1795780800000
+    },
+    {
+      "brand": "Monster",
+      "product": "Ultra White",
+      "shop": "Lidl Florenc",
+      "pricePerLiter": 79.07,
+      "reportedAt": 1795867200000
+    },
+    {
+      "brand": "Monster",
+      "product": "Mango Loco",
+      "shop": "Kaufland Smíchov",
+      "pricePerLiter": 83.38,
+      "reportedAt": 1795867200000
+    },
+    {
+      "brand": "Monster",
+      "product": "Original",
+      "shop": "Tesco Karlín",
+      "pricePerLiter": 72.36,
+      "reportedAt": 1795867200000
+    },
+    {
+      "brand": "Red Bull",
+      "product": "Original",
+      "shop": "Globus Zličín",
+      "pricePerLiter": 145.6,
+      "reportedAt": 1795867200000
+    },
+    {
+      "brand": "Rockstar",
+      "product": "Original",
+      "shop": "Albert Národní",
+      "pricePerLiter": 54.25,
+      "reportedAt": 1795867200000
+    },
+    {
+      "brand": "Big Shock",
+      "product": "Original",
+      "shop": "Billa Vinohrady",
+      "pricePerLiter": 52.34,
+      "reportedAt": 1795867200000
+    },
+    {
+      "brand": "Monster",
+      "product": "Ultra White",
+      "shop": "Kaufland Smíchov",
+      "pricePerLiter": 78.51,
+      "reportedAt": 1795953600000
+    },
+    {
+      "brand": "Monster",
+      "product": "Mango Loco",
+      "shop": "Tesco Karlín",
+      "pricePerLiter": 81.44,
+      "reportedAt": 1795953600000
+    },
+    {
+      "brand": "Monster",
+      "product": "Original",
+      "shop": "Globus Zličín",
+      "pricePerLiter": 74.22,
+      "reportedAt": 1795953600000
+    },
+    {
+      "brand": "Red Bull",
+      "product": "Original",
+      "shop": "Albert Národní",
+      "pricePerLiter": 136.12,
+      "reportedAt": 1795953600000
+    },
+    {
+      "brand": "Rockstar",
+      "product": "Original",
+      "shop": "Billa Vinohrady",
+      "pricePerLiter": 54.37,
+      "reportedAt": 1795953600000
+    },
+    {
+      "brand": "Big Shock",
+      "product": "Original",
+      "shop": "Lidl Florenc",
+      "pricePerLiter": 50.32,
+      "reportedAt": 1795953600000
+    },
+    {
+      "brand": "Monster",
+      "product": "Ultra White",
+      "shop": "Tesco Karlín",
+      "pricePerLiter": 74.51,
+      "reportedAt": 1796040000000
+    },
+    {
+      "brand": "Monster",
+      "product": "Mango Loco",
+      "shop": "Globus Zličín",
+      "pricePerLiter": 82.16,
+      "reportedAt": 1796040000000
+    },
+    {
+      "brand": "Monster",
+      "product": "Original",
+      "shop": "Albert Národní",
+      "pricePerLiter": 77.53,
+      "reportedAt": 1796040000000
+    },
+    {
+      "brand": "Red Bull",
+      "product": "Original",
+      "shop": "Billa Vinohrady",
+      "pricePerLiter": 143,
+      "reportedAt": 1796040000000
+    },
+    {
+      "brand": "Rockstar",
+      "product": "Original",
+      "shop": "Lidl Florenc",
+      "pricePerLiter": 55.99,
+      "reportedAt": 1796040000000
+    },
+    {
+      "brand": "Big Shock",
+      "product": "Original",
+      "shop": "Kaufland Smíchov",
+      "pricePerLiter": 47.66,
+      "reportedAt": 1796040000000
+    },
+    {
+      "brand": "Monster",
+      "product": "Ultra White",
+      "shop": "Globus Zličín",
+      "pricePerLiter": 74.96,
+      "reportedAt": 1796126400000
+    },
+    {
+      "brand": "Monster",
+      "product": "Mango Loco",
+      "shop": "Albert Národní",
+      "pricePerLiter": 83.35,
+      "reportedAt": 1796126400000
+    },
+    {
+      "brand": "Monster",
+      "product": "Original",
+      "shop": "Billa Vinohrady",
+      "pricePerLiter": 73.19,
+      "reportedAt": 1796126400000
+    },
+    {
+      "brand": "Red Bull",
+      "product": "Original",
+      "shop": "Lidl Florenc",
+      "pricePerLiter": 142.63,
+      "reportedAt": 1796126400000
+    },
+    {
+      "brand": "Rockstar",
+      "product": "Original",
+      "shop": "Kaufland Smíchov",
+      "pricePerLiter": 58.2,
+      "reportedAt": 1796126400000
+    },
+    {
+      "brand": "Big Shock",
+      "product": "Original",
+      "shop": "Tesco Karlín",
+      "pricePerLiter": 47.69,
+      "reportedAt": 1796126400000
+    },
+    {
+      "brand": "Monster",
+      "product": "Ultra White",
+      "shop": "Albert Národní",
+      "pricePerLiter": 80.99,
+      "reportedAt": 1796212800000
+    },
+    {
+      "brand": "Monster",
+      "product": "Mango Loco",
+      "shop": "Billa Vinohrady",
+      "pricePerLiter": 82.89,
+      "reportedAt": 1796212800000
+    },
+    {
+      "brand": "Monster",
+      "product": "Original",
+      "shop": "Lidl Florenc",
+      "pricePerLiter": 79.74,
+      "reportedAt": 1796212800000
+    },
+    {
+      "brand": "Red Bull",
+      "product": "Original",
+      "shop": "Kaufland Smíchov",
+      "pricePerLiter": 146.36,
+      "reportedAt": 1796212800000
+    },
+    {
+      "brand": "Rockstar",
+      "product": "Original",
+      "shop": "Tesco Karlín",
+      "pricePerLiter": 57.48,
+      "reportedAt": 1796212800000
+    },
+    {
+      "brand": "Big Shock",
+      "product": "Original",
+      "shop": "Globus Zličín",
+      "pricePerLiter": 49.6,
+      "reportedAt": 1796212800000
+    },
+    {
+      "brand": "Monster",
+      "product": "Ultra White",
+      "shop": "Billa Vinohrady",
+      "pricePerLiter": 76.04,
+      "reportedAt": 1796299200000
+    },
+    {
+      "brand": "Monster",
+      "product": "Mango Loco",
+      "shop": "Lidl Florenc",
+      "pricePerLiter": 81.82,
+      "reportedAt": 1796299200000
+    },
+    {
+      "brand": "Monster",
+      "product": "Original",
+      "shop": "Kaufland Smíchov",
+      "pricePerLiter": 78.9,
+      "reportedAt": 1796299200000
+    },
+    {
+      "brand": "Red Bull",
+      "product": "Original",
+      "shop": "Tesco Karlín",
+      "pricePerLiter": 138.58,
+      "reportedAt": 1796299200000
+    },
+    {
+      "brand": "Rockstar",
+      "product": "Original",
+      "shop": "Globus Zličín",
+      "pricePerLiter": 54.51,
+      "reportedAt": 1796299200000
+    },
+    {
+      "brand": "Big Shock",
+      "product": "Original",
+      "shop": "Albert Národní",
+      "pricePerLiter": 49.52,
+      "reportedAt": 1796299200000
+    },
+    {
+      "brand": "Monster",
+      "product": "Ultra White",
+      "shop": "Lidl Florenc",
+      "pricePerLiter": 81.02,
+      "reportedAt": 1796385600000
+    },
+    {
+      "brand": "Monster",
+      "product": "Mango Loco",
+      "shop": "Kaufland Smíchov",
+      "pricePerLiter": 80.47,
+      "reportedAt": 1796385600000
+    },
+    {
+      "brand": "Monster",
+      "product": "Original",
+      "shop": "Tesco Karlín",
+      "pricePerLiter": 74.87,
+      "reportedAt": 1796385600000
+    },
+    {
+      "brand": "Red Bull",
+      "product": "Original",
+      "shop": "Globus Zličín",
+      "pricePerLiter": 141.7,
+      "reportedAt": 1796385600000
+    },
+    {
+      "brand": "Rockstar",
+      "product": "Original",
+      "shop": "Albert Národní",
+      "pricePerLiter": 57.32,
+      "reportedAt": 1796385600000
+    },
+    {
+      "brand": "Big Shock",
+      "product": "Original",
+      "shop": "Billa Vinohrady",
+      "pricePerLiter": 49.18,
+      "reportedAt": 1796385600000
+    },
+    {
+      "brand": "Monster",
+      "product": "Ultra White",
+      "shop": "Kaufland Smíchov",
+      "pricePerLiter": 79.76,
+      "reportedAt": 1796472000000
+    },
+    {
+      "brand": "Monster",
+      "product": "Mango Loco",
+      "shop": "Tesco Karlín",
+      "pricePerLiter": 79.38,
+      "reportedAt": 1796472000000
+    },
+    {
+      "brand": "Monster",
+      "product": "Original",
+      "shop": "Globus Zličín",
+      "pricePerLiter": 73.71,
+      "reportedAt": 1796472000000
+    },
+    {
+      "brand": "Red Bull",
+      "product": "Original",
+      "shop": "Albert Národní",
+      "pricePerLiter": 137.36,
+      "reportedAt": 1796472000000
+    },
+    {
+      "brand": "Rockstar",
+      "product": "Original",
+      "shop": "Billa Vinohrady",
+      "pricePerLiter": 58.72,
+      "reportedAt": 1796472000000
+    },
+    {
+      "brand": "Big Shock",
+      "product": "Original",
+      "shop": "Lidl Florenc",
+      "pricePerLiter": 52.47,
+      "reportedAt": 1796472000000
+    },
+    {
+      "brand": "Monster",
+      "product": "Ultra White",
+      "shop": "Tesco Karlín",
+      "pricePerLiter": 79.03,
+      "reportedAt": 1796558400000
+    },
+    {
+      "brand": "Monster",
+      "product": "Mango Loco",
+      "shop": "Globus Zličín",
+      "pricePerLiter": 82.98,
+      "reportedAt": 1796558400000
+    },
+    {
+      "brand": "Monster",
+      "product": "Original",
+      "shop": "Albert Národní",
+      "pricePerLiter": 79.18,
+      "reportedAt": 1796558400000
+    },
+    {
+      "brand": "Red Bull",
+      "product": "Original",
+      "shop": "Billa Vinohrady",
+      "pricePerLiter": 135.79,
+      "reportedAt": 1796558400000
+    },
+    {
+      "brand": "Rockstar",
+      "product": "Original",
+      "shop": "Lidl Florenc",
+      "pricePerLiter": 56.81,
+      "reportedAt": 1796558400000
+    },
+    {
+      "brand": "Big Shock",
+      "product": "Original",
+      "shop": "Kaufland Smíchov",
+      "pricePerLiter": 48.18,
+      "reportedAt": 1796558400000
+    },
+    {
+      "brand": "Monster",
+      "product": "Ultra White",
+      "shop": "Globus Zličín",
+      "pricePerLiter": 77.98,
+      "reportedAt": 1796644800000
+    },
+    {
+      "brand": "Monster",
+      "product": "Mango Loco",
+      "shop": "Albert Národní",
+      "pricePerLiter": 80.46,
+      "reportedAt": 1796644800000
+    },
+    {
+      "brand": "Monster",
+      "product": "Original",
+      "shop": "Billa Vinohrady",
+      "pricePerLiter": 78.06,
+      "reportedAt": 1796644800000
+    },
+    {
+      "brand": "Red Bull",
+      "product": "Original",
+      "shop": "Lidl Florenc",
+      "pricePerLiter": 146.24,
+      "reportedAt": 1796644800000
+    },
+    {
+      "brand": "Rockstar",
+      "product": "Original",
+      "shop": "Kaufland Smíchov",
+      "pricePerLiter": 55.9,
+      "reportedAt": 1796644800000
+    },
+    {
+      "brand": "Big Shock",
+      "product": "Original",
+      "shop": "Tesco Karlín",
+      "pricePerLiter": 48.44,
+      "reportedAt": 1796644800000
+    },
+    {
+      "brand": "Monster",
+      "product": "Mango Loco",
+      "shop": "Billa Vinohrady",
+      "pricePerLiter": 79.8,
+      "reportedAt": 1796760018484
+    },
+    {
+      "brand": "Monster",
+      "product": "Original",
+      "shop": "Lidl Florenc",
+      "pricePerLiter": 75.8,
+      "reportedAt": 1796760018629
+    },
+    {
+      "brand": "Red Bull",
+      "product": "Original",
+      "shop": "Tesco Karlín",
+      "pricePerLiter": 139.6,
+      "reportedAt": 1796760018645
+    },
+    {
+      "brand": "Rockstar",
+      "product": "Original",
+      "shop": "Albert Národní",
+      "pricePerLiter": 57.8,
+      "reportedAt": 1796760018676
+    },
+    {
+      "brand": "Big Shock",
+      "product": "Original",
+      "shop": "Kaufland Smíchov",
+      "pricePerLiter": 49.8,
+      "reportedAt": 1796760018690
+    }
+  ],
+  "deals": [
+    {
+      "id": "d_089b429a",
+      "brand": "Monster",
+      "product": "Ultra White",
+      "shop": {
+        "name": "Albert Národní",
+        "city": "Praha",
+        "lat": 50.0817,
+        "lon": 14.4183
+      },
+      "price": 30,
+      "cans": 1,
+      "volumeMl": 500,
+      "pricePerCan": 30,
+      "discountPct": 23,
+      "isDeal": true,
+      "confirmations": 1,
+      "validUntil": "2026-12-15T23:59:00.000Z"
+    },
+    {
+      "id": "d_9f04f94a",
+      "brand": "Monster",
+      "product": "Ultra White",
+      "shop": {
+        "name": "Kaufland Smíchov",
+        "city": "Praha",
+        "lat": 50.07,
+        "lon": 14.4035
+      },
+      "price": 30,
+      "cans": 1,
+      "volumeMl": 500,
+      "pricePerCan": 30,
+      "discountPct": 23,
+      "isDeal": true,
+      "confirmations": 1,
+      "validUntil": "2026-12-15T23:59:00.000Z"
+    },
+    {
+      "id": "d_ed0fe304",
+      "brand": "Monster",
+      "product": "Mango Loco",
+      "shop": {
+        "name": "Billa Vinohrady",
+        "city": "Praha",
+        "lat": 50.0755,
+        "lon": 14.452
+      },
+      "price": 39.9,
+      "cans": 1,
+      "volumeMl": 500,
+      "pricePerCan": 39.9,
+      "discountPct": 0,
+      "isDeal": false,
+      "confirmations": 1,
+      "validUntil": "2027-01-31T23:59:00.000Z"
+    },
+    {
+      "id": "d_c21a205d",
+      "brand": "Monster",
+      "product": "Original",
+      "shop": {
+        "name": "Lidl Florenc",
+        "city": "Praha",
+        "lat": 50.0905,
+        "lon": 14.4396
+      },
+      "price": 37.9,
+      "cans": 1,
+      "volumeMl": 500,
+      "pricePerCan": 37.9,
+      "discountPct": 0,
+      "isDeal": false,
+      "confirmations": 1,
+      "validUntil": "2027-01-31T23:59:00.000Z"
+    },
+    {
+      "id": "d_5efd34dc",
+      "brand": "Red Bull",
+      "product": "Original",
+      "shop": {
+        "name": "Tesco Karlín",
+        "city": "Praha",
+        "lat": 50.092,
+        "lon": 14.445
+      },
+      "price": 34.9,
+      "cans": 1,
+      "volumeMl": 250,
+      "pricePerCan": 34.9,
+      "discountPct": 0,
+      "isDeal": false,
+      "confirmations": 1,
+      "validUntil": "2027-01-31T23:59:00.000Z"
+    },
+    {
+      "id": "d_61709a99",
+      "brand": "Rockstar",
+      "product": "Original",
+      "shop": {
+        "name": "Albert Národní",
+        "city": "Praha",
+        "lat": 50.0817,
+        "lon": 14.4183
+      },
+      "price": 28.9,
+      "cans": 1,
+      "volumeMl": 500,
+      "pricePerCan": 28.9,
+      "discountPct": -2,
+      "isDeal": false,
+      "confirmations": 1,
+      "validUntil": "2027-01-31T23:59:00.000Z"
+    },
+    {
+      "id": "d_00533bc9",
+      "brand": "Big Shock",
+      "product": "Original",
+      "shop": {
+        "name": "Kaufland Smíchov",
+        "city": "Praha",
+        "lat": 50.07,
+        "lon": 14.4035
+      },
+      "price": 24.9,
+      "cans": 1,
+      "volumeMl": 500,
+      "pricePerCan": 24.9,
+      "discountPct": 0,
+      "isDeal": false,
+      "confirmations": 1,
+      "validUntil": "2027-01-31T23:59:00.000Z"
+    }
+  ],
+  "subscribers": [],
+  "shops": [
+    {
+      "name": "Albert Národní",
+      "city": "Praha",
+      "lat": 50.0817,
+      "lon": 14.4183
+    },
+    {
+      "name": "Billa Vinohrady",
+      "city": "Praha",
+      "lat": 50.0755,
+      "lon": 14.452
+    },
+    {
+      "name": "Lidl Florenc",
+      "city": "Praha",
+      "lat": 50.0905,
+      "lon": 14.4396
+    },
+    {
+      "name": "Kaufland Smíchov",
+      "city": "Praha",
+      "lat": 50.07,
+      "lon": 14.4035
+    },
+    {
+      "name": "Tesco Karlín",
+      "city": "Praha",
+      "lat": 50.092,
+      "lon": 14.445
+    },
+    {
+      "name": "Globus Zličín",
+      "city": "Praha",
+      "lat": 50.0523,
+      "lon": 14.29
+    },
+    {
+      "name": "Tesco Anděl",
+      "city": "Plzeňská 8, Praha",
+      "lat": 50.0715,
+      "lon": 14.4012
+    }
+  ]
+}
