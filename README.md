@@ -7,9 +7,6 @@ Dvě propojené aplikace na sledování cen a slev energy drinků v obchodech.
 | [wa_skupina_a](wa_skupina_a/README.md) | Webhook | Přijímá hlášení cen, pozná slevu podle průměrné ceny v různých obchodech a rozesílá podepsané webhooky odběratelům. |
 | [wa_skupina_b](wa_skupina_b/README.md) | WebSocket | Přijímá webhooky od A a v prohlížeči živě ukazuje slevy v okolí seřazené podle vzdálenosti. |
 
-Kontrakt rozhraní mezi aplikacemi (payloady, podpis, chybové odpovědi, chování při nedostupnosti partnera)
-je v obou projektech stejný: [wa_skupina_a/docs/kontrakt.md](wa_skupina_a/docs/kontrakt.md).
-
 ## Spuštění obou aplikací
 
 Potřeba je Node.js 22 nebo novější.
